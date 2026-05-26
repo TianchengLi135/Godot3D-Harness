@@ -1,19 +1,17 @@
 {
-  "mcpServers": {
+  "mcp": {
     "godot": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@coding-solo/godot-mcp"],
-      "env": {
-        "GODOT_PATH": "D:\\D_Desk\\项目\\Godot_v4.6.3-stable_win64\\Godot_v4.6.3-stable_win64.exe"
-      },
-      "description": "Godot editor control — launch, run projects, capture debug output"
+      "type": "local",
+      "command": ["npx", "-y", "@coding-solo/godot-mcp"],
+      "enabled": true,
+      "environment": {
+        "GODOT_PATH": "C:\\Godot\\Godot_v4.x-stable_win64.exe"
+      }
     },
     "godot-docs": {
-      "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@nihilantropy/godot-mcp-docs"],
-      "description": "Live Godot API documentation search"
+      "type": "local",
+      "command": ["npx", "-y", "@nihilantropy/godot-mcp-docs"],
+      "enabled": true
     }
   },
   "permission": {
