@@ -1,12 +1,11 @@
 {
-  "$schema": "https://opencode.ai/config.json",
   "mcpServers": {
     "godot": {
       "type": "stdio",
       "command": "npx",
       "args": ["-y", "@coding-solo/godot-mcp"],
       "env": {
-        "GODOT_PATH": "C:\\Program Files\\Godot\\Godot_v4.x-stable_win64.exe"
+        "GODOT_PATH": "D:\\D_Desk\\项目\\Godot_v4.6.3-stable_win64\\Godot_v4.6.3-stable_win64.exe"
       },
       "description": "Godot editor control — launch, run projects, capture debug output"
     },
