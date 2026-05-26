@@ -10,7 +10,7 @@
     },
     "godot-docs": {
       "type": "local",
-      "command": ["npx", "-y", "@nihilantropy/godot-mcp-docs"],
+      "command": ["npx", "-y", "godot-forge"],
       "enabled": true
     }
   },
