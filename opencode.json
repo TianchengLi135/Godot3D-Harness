@@ -1,0 +1,32 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcpServers": {
+    "godot": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@coding-solo/godot-mcp"],
+      "env": {
+        "GODOT_PATH": "C:\\Program Files\\Godot\\Godot_v4.x-stable_win64.exe"
+      },
+      "description": "Godot editor control — launch, run projects, capture debug output"
+    },
+    "godot-docs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@nihilantropy/godot-mcp-docs"],
+      "description": "Live Godot API documentation search"
+    }
+  },
+  "permission": {
+    "skill": {
+      "*": "allow",
+      "godot-export": "ask",
+      "godot-shader": "ask"
+    }
+  },
+  "instructions": [
+    "When working with Godot projects, always load the relevant skill before writing GDScript code.",
+    "Use the godot MCP server to run and test the project after making changes.",
+    "Use the godot-docs MCP server to verify API usage before writing unfamiliar Godot code."
+  ]
+}
